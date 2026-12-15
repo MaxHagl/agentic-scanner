@@ -108,7 +108,12 @@ poetry run python benchmarks/evaluation.py
 
 Built by [Maximilian Hagl](https://github.com/MaxHagl). 
 
-I am currently a student actively seeking a **Software Engineering** or **Security Engineering internship**. I am passionate about the intersection of modern AI engineering and robust cybersecurity principles. If your team is building the future of AI infrastructure or tooling, I would love to connect!
+I am completing separate B.S. degrees in **Cybersecurity** and **Mathematics** at
+**Drury University**, with graduation expected in **May 2027**. I am seeking
+**full-time Security Engineering or AI Security opportunities** from **May 15, 2027**.
+I build Python tools for AI-agent and dependency security and research reproducible
+language-model evaluation. I am based in **Springfield, Missouri**, and open to
+relocation to **Germany**. [Connect with me on LinkedIn](https://www.linkedin.com/in/maximilian-hagl-drury).
 
 *Feel free to reach out or open an issue if you want to chat about the project.*
 
